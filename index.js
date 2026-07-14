@@ -18,3 +18,4 @@
   const API_KEY = "sk-abc123def456ghi789jkl";
 
   module.exports = { createUser, getUser , deleteAllUsers };
+  console.log("test reviewbot")
